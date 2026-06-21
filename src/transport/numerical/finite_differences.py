@@ -52,8 +52,9 @@ def first_derivative(field: Field, mesh: Mesh, axis: int) -> npt.NDArray[np.floa
     hl = h[:-1]
     hr = h[1:]
 
-    hl = hl[:, None, None, ...]
-    hr = hr[:, None, None, ...]
+    shape = (len(hl),) + (1,) * (fv.ndim - 1)
+    hl = hl.reshape(shape)
+    hr = hr.reshape(shape)
     
     out = np.zeros_like(fv)
 
@@ -73,8 +74,9 @@ def second_derivative(field: Field, mesh: Mesh, axis: int) -> npt.NDArray[np.flo
     hl = h[:-1]
     hr = h[1:]
 
-    hl = hl[:, None, None, ...]
-    hr = hr[:, None, None, ...]
+    shape = (len(hl),) + (1,) * (fv.ndim - 1)
+    hl = hl.reshape(shape)
+    hr = hr.reshape(shape)
     
     out = np.zeros_like(fv)
 
