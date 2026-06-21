@@ -1,0 +1,19 @@
+[project]
+name = "transport-simulation"
+version = "0.1.0"
+description = "Computational transport modeling with analytical and numerical solvers"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "pandas",
+    "jupyter",
+    "pytest"
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"

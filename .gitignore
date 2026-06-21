@@ -1,0 +1,19 @@
+# virtual environment
+.venv/
+
+# python
+__pycache__/
+*.pyc
+
+# jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# outputs
+results/
+data/processed/
+
+# OS
+.DS_Store
