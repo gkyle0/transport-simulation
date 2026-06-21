@@ -17,3 +17,8 @@ data/processed/
 
 # OS
 .DS_Store
+
+# build / packaging artifacts
+*.egg-info/
+build/
+dist/
